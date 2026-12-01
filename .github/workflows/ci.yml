@@ -16,3 +16,6 @@ jobs:
   # Toute la CI est dans le dépôt kraken : on l'appelle, version de main
   kraken:
     uses: ChevalierPierree/kraken/.github/workflows/kraken.yml@main
+    # Les secrets ne sont pas transmis tout seuls : on passe la clé de déploiement
+    secrets:
+      KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
