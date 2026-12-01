@@ -2,7 +2,7 @@
 # La CI le lit et génère le DAG. C'est le seul fichier à modifier pour changer le planning.
 
 # Tous les jours à 6h00 UTC (minute, heure, jour, mois, jour de la semaine)
-schedule: "0 6 * * *"
+schedule: "45 6 * * *"
 # En cas d'échec : 2 nouvelles tentatives
 retries: 2
 # Écart entre deux tentatives
